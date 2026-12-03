@@ -34,7 +34,7 @@ public class client {
 
   public client(int port) {
     // assumes local host
-    this.sock = conn("127.0.0.1",port) // FIXME: issue #6
+    this.sock = conn("127.0.0.1",port); // FIXME: issue #6
   }
 
   public client(String sAdd, int port) {
